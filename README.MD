@@ -197,7 +197,13 @@ RuntimeError: DSLRuntimeError ... NVVM_ERROR_INVALID_OPTION
 По симптомам падал не код, а низкоуровневая CUDA/NVVM-инициализация в стеке `vLLM`.
 
 Реализовать не вышло.
+
+
+
 ![Logo](https://preview.redd.it/how-the-michigan-admissions-team-be-feelin-when-they-write-v0-bs40i6wv5gdg1.png?auto=webp&s=f0b3fee0448fb47057383f8293a4d12e9cb66dac)
+
+
+
 
 Но я попробую еще раз.
 
