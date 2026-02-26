@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.pytest_cache/
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+logs/
+runs/
+outputs/
+checkpoints/
+wandb/
+mlruns/
+
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+
+# train_operator_blanks.jsonl
+# test_datasets/
+
+*.pdf
+НЕНУЖНОЕ

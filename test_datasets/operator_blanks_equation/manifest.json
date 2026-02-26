@@ -1,0 +1,57 @@
+{
+  "game": "OperatorBlanksEquation",
+  "seed": 2026,
+  "samples_per_difficulty": 200,
+  "difficulties": {
+    "1": {
+      "file": "difficulty_01.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "2": {
+      "file": "difficulty_02.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "3": {
+      "file": "difficulty_03.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "4": {
+      "file": "difficulty_04.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "5": {
+      "file": "difficulty_05.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "6": {
+      "file": "difficulty_06.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "7": {
+      "file": "difficulty_07.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "8": {
+      "file": "difficulty_08.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "9": {
+      "file": "difficulty_09.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    },
+    "10": {
+      "file": "difficulty_10.jsonl",
+      "rows": 200,
+      "all_gold_verify_ok": true
+    }
+  }
+}
